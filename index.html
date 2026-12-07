@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="assets/logo-dark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
@@ -30,17 +30,17 @@
           <circle cx="680.5" cy="583" r="86.5" stroke="#1E293B" stroke-width="50.5"/>
         </svg>
         <span class="brand-text">
-          <span class="brand-name">LISTENING LAB</span>
-          <span class="brand-sub">NHÓM 06</span>
+          <span class="brand-name">Listening Lab</span>
+          <span class="brand-sub">Nhóm 06</span>
         </span>
       </a>
 
       <nav class="site-nav" aria-label="Điều hướng chính">
         <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"/>
           </svg>
-          <span>Mở menu</span>
+          <span>Menu</span>
         </button>
 
         <ul id="site-menu" class="site-menu" popover="auto">
@@ -51,7 +51,7 @@
           <li><a href="san-pham.html">Sản phẩm</a></li>
         </ul>
 
-        <a class="header-cta" href="index.html#tong-quan">Khám phá dự án →</a>
+        <a class="header-cta" href="index.html#tong-quan">Khám phá dự án</a>
       </nav>
     </div>
   </header>
@@ -59,111 +59,75 @@
   <main id="noi-dung-chinh" tabindex="-1">
     <!-- Hero Section -->
     <section class="hero-v2">
-      <div class="hero-orb hero-orb--orange" aria-hidden="true"></div>
-      <div class="hero-orb hero-orb--teal" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <line x1="3" y1="4" x2="3" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="11" y1="4" x2="11" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              Đồ án Kỹ năng mềm 2026–2027 · Nhóm 06
+            </span>
 
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="pill-badge">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            Đồ án Kỹ năng mềm 2026 – 2027 | Nhóm 06
-          </span>
+            <h1>Listening Lab – Tháo bỏ định kiến, lắng nghe trọn vẹn</h1>
 
-          <h1>
-            <span class="gradient-title">LISTENING LAB</span> – Tháo Bỏ Định Kiến, Lắng Nghe Trọn Vẹn
-          </h1>
+            <p class="hero-lead">
+              Hồ sơ nghiên cứu và phim ngắn mockumentary “Chiến Thần Đọc Vị” về cách tháo bỏ bộ lọc định kiến để hợp tác và thấu hiểu.
+            </p>
 
-          <dl class="hero-meta-dl">
-            <div class="hero-meta-row">
-              <dt>Đề tài</dt>
-              <dd><span lang="en">“Already-Always-Listening”</span></dd>
+            <dl class="hero-notes">
+              <div class="hero-note-row">
+                <dt>Đề tài</dt>
+                <dd lang="en">Already-Always-Listening</dd>
+              </div>
+              <div class="hero-note-row">
+                <dt>Slogan</dt>
+                <dd>
+                  <span lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</span> — Lắng nghe bằng tâm trí rộng mở, kết nối bằng trái tim chân thành
+                </dd>
+              </div>
+            </dl>
+
+            <div class="btn-row">
+              <a class="btn btn--highlight" href="#tong-quan">Khám phá dự án</a>
+              <a class="btn btn--card" href="thanh-vien.html">Gặp gỡ 6 thành viên</a>
             </div>
-            <div class="hero-meta-row">
-              <dt>Slogan</dt>
-              <dd>
-                <strong lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</strong><br>
-                <span class="text-sm text-muted">Lắng nghe bằng tâm trí rộng mở, kết nối bằng trái tim chân thành</span>
-              </dd>
+          </div>
+
+          <div class="studio-card">
+            <a class="studio-frame" href="san-pham.html" aria-label="Xem thông tin phim ngắn Chiến Thần Đọc Vị">
+              <img src="assets/images/poster/poster-ngang.jpg" alt="Poster ngang phim ngắn Chiến Thần Đọc Vị của Nhóm 06" width="1024" height="576" fetchpriority="high">
+            </a>
+
+            <div class="wave-stage">
+              <svg viewBox="0 0 640 120" fill="none" role="img" aria-labelledby="hero-wave-title">
+                <title id="hero-wave-title">Sóng âm chuyển hóa từ nhiễu định kiến sang hài hòa lắng nghe</title>
+                <path d="M0 54 L28 24 L60 92 L94 18 L128 98 L164 32 L198 86 L236 42 L274 68 L298 60" stroke="#A39B90" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M0 74 L38 96 L78 30 L118 102 L154 26 L192 84 L232 36 L270 74 L298 60" stroke="#5E554A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="320" cy="60" r="18" fill="#FDFBF7" stroke="#C84607" stroke-width="1.5"/>
+                <line x1="315" y1="56" x2="315" y2="64" stroke="#C84607" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="320" y1="52" x2="320" y2="68" stroke="#C84607" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="325" y1="56" x2="325" y2="64" stroke="#C84607" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M342 60 C384 22, 430 22, 474 60 C518 98, 566 98, 640 48" stroke="#C84607" stroke-width="2" stroke-linecap="round"/>
+                <path d="M342 60 C384 36, 430 36, 474 60 C518 84, 566 84, 640 56" stroke="#0F766E" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+              <div class="wave-caption">
+                <span>Định kiến</span>
+                <span>Bộ lọc 06 · Chuyển hóa</span>
+                <span class="text-teal">Lắng nghe trọn vẹn</span>
+              </div>
             </div>
-          </dl>
-
-          <div class="btn-row">
-            <a class="btn btn--highlight" href="#tong-quan">Khám Phá Dự Án ↓</a>
-            <a class="btn btn--card" href="thanh-vien.html">Gặp Gỡ 6 Thành Viên →</a>
           </div>
         </div>
 
-        <!-- Right Visual Card -->
-        <div class="wave-card-v2">
-          <div class="wave-card-bar">
-            <span>ĐỊNH KIẾN</span>
-            <span class="dots-trio" aria-hidden="true"><span></span><span></span><span></span></span>
-            <span class="text-teal">LẮNG NGHE TRỌN VẸN</span>
-          </div>
-
-          <div class="wave-stage">
-            <svg viewBox="0 0 640 320" fill="none" role="img" aria-labelledby="hero-wave-title">
-              <title id="hero-wave-title">Minh họa sóng âm chuyển hóa từ định kiến sang lắng nghe trọn vẹn</title>
-              <defs>
-                <pattern id="hero-dots" width="24" height="24" patternUnits="userSpaceOnUse">
-                  <circle cx="2" cy="2" r="1.4" fill="#CBD5E1"/>
-                </pattern>
-              </defs>
-              <rect width="640" height="320" fill="url(#hero-dots)" opacity="0.65"/>
-
-              <!-- Left tangled chaotic lines (Định kiến) -->
-              <path d="M0 112 L34 64 L72 198 L108 48 L148 232 L188 86 L228 214 L268 124 L298 160" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M0 184 L42 238 L88 92 L126 244 L172 68 L212 194 L256 102 L298 160" stroke="#475569" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M0 144 L52 108 L92 178 L140 120 L184 252 L222 80 L264 188 L298 160" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
-              <path d="M12 252 L64 148 L114 208 L158 54 L204 168 L248 134 L298 160" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
-
-              <!-- Central filter node -->
-              <circle cx="320" cy="160" r="46" fill="#FFFFFF" stroke="#F97316" stroke-width="2.5" class="animate-dash"/>
-              <circle cx="320" cy="160" r="30" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
-              <path d="M308 160H332M320 148V172" stroke="#C2410C" stroke-width="3" stroke-linecap="round" transform="rotate(45 320 160)"/>
-
-              <!-- Right smooth harmonic waves -->
-              <path d="M342 160 C384 68, 430 68, 474 160 C518 252, 566 252, 640 132" stroke="#F97316" stroke-width="3.5" stroke-linecap="round"/>
-              <path d="M342 160 C384 102, 430 102, 474 160 C518 218, 566 218, 640 148" stroke="#0D9488" stroke-width="3.2" stroke-linecap="round"/>
-              <path d="M342 160 C384 128, 430 128, 474 160 C518 192, 566 192, 640 160" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" class="animate-dash"/>
-
-              <!-- 12 Animated Equalizer Bars -->
-              <g fill="#F97316" opacity="0.88">
-                <rect class="animate-wave-bar" x="392" y="142" width="6" height="36" rx="3" style="animation-delay:0s"/>
-                <rect class="animate-wave-bar" x="412" y="130" width="6" height="60" rx="3" style="animation-delay:.12s"/>
-                <rect class="animate-wave-bar" x="432" y="118" width="6" height="84" rx="3" style="animation-delay:.24s"/>
-                <rect class="animate-wave-bar" x="452" y="136" width="6" height="48" rx="3" style="animation-delay:.36s"/>
-                <rect class="animate-wave-bar" x="472" y="144" width="6" height="32" rx="3" style="animation-delay:.48s"/>
-                <rect class="animate-wave-bar" x="492" y="126" width="6" height="68" rx="3" style="animation-delay:.6s"/>
-                <rect class="animate-wave-bar" x="512" y="114" width="6" height="92" rx="3" style="animation-delay:.72s"/>
-                <rect class="animate-wave-bar" x="532" y="134" width="6" height="52" rx="3" style="animation-delay:.84s"/>
-                <rect class="animate-wave-bar" x="552" y="124" width="6" height="72" rx="3" style="animation-delay:.96s"/>
-                <rect class="animate-wave-bar" x="572" y="138" width="6" height="44" rx="3" style="animation-delay:1.08s"/>
-                <rect class="animate-wave-bar" x="592" y="128" width="6" height="64" rx="3" style="animation-delay:1.2s"/>
-                <rect class="animate-wave-bar" x="612" y="142" width="6" height="36" rx="3" style="animation-delay:1.32s"/>
-              </g>
-            </svg>
-          </div>
+        <div class="stat-ledger">
+          <div class="stat-entry"><strong>06</strong><span>thành viên</span></div>
+          <div class="stat-entry"><strong>10</strong><span>tuần thực hiện</span></div>
+          <div class="stat-entry"><strong>7–10</strong><span>phút phim ngắn</span></div>
+          <div class="stat-entry"><strong>05</strong><span>sản phẩm bàn giao</span></div>
         </div>
-      </div>
-
-      <!-- 4 Stat Tiles -->
-      <div class="container stat-tiles">
-        <div class="stat-tile"><strong>06</strong><span>thành viên</span></div>
-        <div class="stat-tile"><strong>10</strong><span>tuần thực hiện</span></div>
-        <div class="stat-tile"><strong>7–10</strong><span>phút phim ngắn</span></div>
-        <div class="stat-tile"><strong>05</strong><span>sản phẩm bàn giao</span></div>
-      </div>
-
-      <!-- Dark Marquee Strip -->
-      <div class="marquee-band">
-        <div class="marquee-viewport">
-          <div class="marquee-track">
-            <span>Lắng nghe không phán xét ✦ Tháo bỏ bộ lọc định kiến ✦ Kết nối bằng trái tim chân thành ✦ Mở lòng để lắng nghe ✦ Hợp tác bắt đầu từ thấu hiểu ✦</span>
-            <span aria-hidden="true">Lắng nghe không phán xét ✦ Tháo bỏ bộ lọc định kiến ✦ Kết nối bằng trái tim chân thành ✦ Mở lòng để lắng nghe ✦ Hợp tác bắt đầu từ thấu hiểu ✦</span>
-          </div>
-        </div>
-        <button class="marquee-pause" type="button" data-toggle-motion>Tạm dừng chuyển động</button>
       </div>
     </section>
 
@@ -177,7 +141,7 @@
             “Already-Always-Listening” là thói quen lắng nghe khi trong đầu đã có sẵn câu trả lời: “Tôi biết thừa bạn định nói gì rồi”, hay “Ý kiến này chắc chắn không khả thi”. Bộ lọc định kiến ấy khiến ta nghe mà không thật sự hiểu, gây hiểu lầm và dập tắt sự sáng tạo của cả nhóm.
           </p>
           <p>
-            Trong hành trình 10 tuần, LISTENING LAB biến chủ đề này thành một phim ngắn 7–10 phút mang tên <strong>“Chiến Thần Đọc Vị”</strong> (<em>“Đọc vị người khác. Quên đọc chính mình.”</em>), cùng bộ Poster truyền thông và hồ sơ đồ án ghi lại toàn bộ quá trình hợp tác.
+            Trong hành trình 10 tuần, Listening Lab biến chủ đề này thành một phim ngắn 7–10 phút mang tên “Chiến Thần Đọc Vị” (“Đọc vị người khác. Quên đọc chính mình.”), cùng bộ Poster truyền thông và hồ sơ đồ án ghi lại toàn bộ quá trình hợp tác.
           </p>
         </div>
 
@@ -358,7 +322,7 @@
       <div class="container">
         <div class="sec-head">
           <span class="eyebrow">Thư viện ảnh</span>
-          <h2>Khoảnh Khắc Hợp Tác &amp; Hậu Trường</h2>
+          <h2>Khoảnh khắc hợp tác &amp; hậu trường</h2>
           <p>Những buổi họp, những lần bấm máy và cả những tiếng cười – nơi tinh thần lắng nghe được thực hành mỗi ngày.</p>
         </div>
 
@@ -428,10 +392,10 @@
         <article class="bts-video-card">
           <div class="row-between">
             <div class="stack-xs">
-              <span class="eyebrow text-teal">Video hậu trường quay phim</span>
+              <span class="eyebrow eyebrow--teal">Video hậu trường quay phim</span>
               <h3>Clip hậu trường vui nhộn tại trường (17 giây)</h3>
             </div>
-            <a class="btn btn--card btn--sm" href="san-pham.html#hau-truong">Xem trong trang Sản phẩm →</a>
+            <a class="btn btn--card btn--sm" href="san-pham.html#hau-truong">Xem trong trang Sản phẩm</a>
           </div>
           <video class="bts-video" controls loading="lazy" preload="metadata" poster="assets/images/gallery/hau-truong-6.jpg" width="1280" height="720">
             <source src="assets/media/hau-truong.mp4" type="video/mp4">
@@ -445,7 +409,7 @@
     <section class="sec">
       <div class="container">
         <div class="card-v2" style="padding: clamp(1.75rem, 4vw, 2.75rem); gap: 1rem;">
-          <span class="eyebrow">LISTENING LAB</span>
+          <span class="eyebrow">Listening Lab · Nhóm 06</span>
           <h2>Cùng tìm hiểu cách chúng tôi làm việc</h2>
           <p>Hợp đồng nhóm, quy tắc ứng xử và kế hoạch giao tiếp – nền móng cho một tập thể biết lắng nghe.</p>
           <div class="btn-row">
@@ -471,11 +435,6 @@
   </dialog>
 
   <footer class="site-footer">
-    <svg class="footer-wave" viewBox="0 0 1200 120" fill="none" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 60 C240 10, 460 110, 720 55 C960 5, 1080 85, 1200 45" stroke="#F97316" stroke-width="3"/>
-      <path d="M0 80 C280 120, 520 15, 780 75 C980 118, 1100 35, 1200 68" stroke="#0D9488" stroke-width="2.5"/>
-    </svg>
-
     <div class="container">
       <div class="footer-grid">
         <div class="stack-sm">
@@ -491,18 +450,18 @@
               <circle cx="680.5" cy="583" r="86.5" stroke="#FFFFFF" stroke-width="50.5"/>
             </svg>
             <div class="stack-xs">
-              <strong class="text-ink" style="font-family: var(--font-heading);">LISTENING LAB – Nhóm 06</strong>
-              <span class="text-sm text-ink-muted">Đồ án Kỹ năng mềm 2026 – 2027</span>
+              <strong class="text-ink" style="font-family: var(--font-heading); font-weight: 500;">Listening Lab – Nhóm 06</strong>
+              <span class="text-sm text-ink-muted">Đồ án Kỹ năng mềm 2026–2027</span>
             </div>
           </div>
-          <p style="color: #FDBA74; font-family: var(--font-heading); font-weight: 700; font-size: 0.9rem;">
+          <p style="color: #FDBA74; font-family: var(--font-heading); font-weight: 500; font-size: 0.875rem;">
             <span lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</span>
           </p>
           <p class="text-sm text-ink-muted">Lắng nghe bằng tâm trí rộng mở, kết nối bằng trái tim chân thành</p>
         </div>
 
         <div class="stack-sm">
-          <h3 class="text-ink" style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em;">Điều hướng nhanh</h3>
+          <h3 class="text-ink" style="font-size: 0.875rem; font-weight: 500;">Điều hướng nhanh</h3>
           <ul class="footer-links">
             <li><a href="index.html">Trang chủ</a></li>
             <li><a href="thanh-vien.html">Thành viên</a></li>
@@ -513,20 +472,20 @@
         </div>
 
         <div class="stack-sm">
-          <h3 class="text-ink" style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em;">Môn học</h3>
+          <h3 class="text-ink" style="font-size: 0.875rem; font-weight: 500;">Môn học</h3>
           <p class="text-sm text-ink-muted">
-            Đồ án Kỹ năng mềm 2026 – 2027<br>
+            Đồ án Kỹ năng mềm 2026–2027<br>
             Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM
           </p>
           <p class="text-sm text-ink-muted">
-            <strong class="text-ink">Đề tài:</strong> <span lang="en">Already-Always-Listening</span>
+            <span class="text-ink">Đề tài:</span> <span lang="en">Already-Always-Listening</span>
           </p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 LISTENING LAB · Nhóm 06</span>
-        <span>Đồ án môn Kỹ năng mềm. Thiết kế bởi Nhóm 06.</span>
+        <span>© 2026 Listening Lab · Nhóm 06</span>
+        <span>Đồ án môn Kỹ năng mềm · Thiết kế bởi Nhóm 06</span>
       </div>
     </div>
   </footer>

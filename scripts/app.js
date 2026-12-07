@@ -102,25 +102,6 @@
     });
   }
 
-  // Hero Motion Pause Control (WCAG 2.2.2)
-  function initMotionControls() {
-    const toggleBtns = document.querySelectorAll("[data-toggle-motion]");
-    if (toggleBtns.length === 0) return;
-
-    let paused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const applyState = () => {
-      document.body.classList.toggle("is-motion-paused", paused);
-      toggleBtns.forEach((b) => {
-        b.textContent = paused ? "Chạy hiệu ứng" : "Tạm dừng chuyển động";
-      });
-    };
-    applyState();
-    toggleBtns.forEach((b) => b.addEventListener("click", () => {
-      paused = !paused;
-      applyState();
-    }));
-  }
-
   // Lazy-load video fallback for browsers without native <video loading="lazy">
   function initLazyMediaFallback() {
     if (Object.hasOwn(HTMLMediaElement.prototype, "loading")) return;
@@ -280,7 +261,6 @@
   document.addEventListener("DOMContentLoaded", () => {
     initNavbar();
     initDialogs();
-    initMotionControls();
     initLazyMediaFallback();
     initModals();
     initExportsAndCopy();
