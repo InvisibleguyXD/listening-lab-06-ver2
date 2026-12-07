@@ -258,11 +258,36 @@
     });
   }
 
+  // Signature Interaction: Prejudice Filter Switch ("Nhiễu -> Tín hiệu")
+  function initFilterSwitch() {
+    const box = document.querySelector("[data-filter-demo]");
+    const btn = document.querySelector("[data-filter-toggle]");
+    const statusText = document.querySelector("[data-filter-status]");
+    if (!box || !btn) return;
+
+    const applyState = (clean) => {
+      box.dataset.filter = clean ? "clean" : "biased";
+      btn.setAttribute("aria-checked", clean ? "true" : "false");
+      btn.textContent = clean ? "Bật lại định kiến" : "Tháo bộ lọc ngay";
+      if (statusText) {
+        statusText.textContent = clean
+          ? "Chế độ tín hiệu: Nghe trọn ngữ cảnh"
+          : "Bộ lọc mặc định: Đang suy diễn";
+      }
+    };
+
+    btn.addEventListener("click", () => {
+      const nextClean = box.dataset.filter !== "clean";
+      applyState(nextClean);
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initNavbar();
     initDialogs();
     initLazyMediaFallback();
     initModals();
     initExportsAndCopy();
+    initFilterSwitch();
   });
 })();
