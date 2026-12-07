@@ -4,10 +4,12 @@ description: Hệ thống nhận diện "Nhiễu → tín hiệu" cho website đ
 colors:
   signal-ground: "#0d1114"
   signal-surface: "#141a1f"
+  signal-surface-hover: "#1c242b"
   signal-paper: "#f1f3f2"
   paper-surface: "#ffffff"
   paper-subtle: "#e6eae9"
   ink: "#14191c"
+  ink-hover: "#232c31"
   ink-secondary: "#435054"
   ink-on-dark: "#f2f4f2"
   ink-muted-dark: "#9da8a6"
@@ -16,7 +18,11 @@ colors:
   signal-text: "#b83e0e"
   signal-bright: "#f06d3b"
   signal-teal: "#2a726f"
+  signal-ready: "#5eead4"
   poster-amber: "#e5d0b1"
+  logo-navy: "#1e293b"
+  logo-orange: "#f97316"
+  logo-teal: "#0d9488"
 typography:
   display:
     fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
@@ -30,17 +36,47 @@ typography:
     fontWeight: 600
     lineHeight: 1.14
     letterSpacing: "-0.02em"
+  subheadline:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "1.625rem"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-0.015em"
   title:
     fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
     fontSize: "1.375rem"
     fontWeight: 600
     lineHeight: 1.28
     letterSpacing: "-0.01em"
+  title-compact:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "1.25rem"
+    fontWeight: 600
+    lineHeight: 1.3
+    letterSpacing: "-0.01em"
+  lead:
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 500
+    lineHeight: 1.55
+    letterSpacing: "0em"
   body:
     fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.65
+    letterSpacing: "0em"
+  caption:
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
+    fontSize: "0.875rem"
+    fontWeight: 400
+    lineHeight: 1.55
+    letterSpacing: "0em"
+  meta:
+    fontFamily: "Be Vietnam Pro, system-ui, sans-serif"
+    fontSize: "0.8125rem"
+    fontWeight: 500
+    lineHeight: 1.45
     letterSpacing: "0em"
   label:
     fontFamily: "Be Vietnam Pro, system-ui, sans-serif"

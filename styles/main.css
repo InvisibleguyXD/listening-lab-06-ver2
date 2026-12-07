@@ -140,21 +140,21 @@ h1, h2, h3, h4 {
 }
 
 h1 {
-  font-size: clamp(2.35rem, 1.5rem + 2.8vw, 3.75rem);
+  font-size: clamp(2.375rem, 1.5rem + 2.8vw, 4rem);
   font-weight: 700;
   line-height: 1.07;
   letter-spacing: -0.025em;
 }
 
 h2 {
-  font-size: clamp(1.65rem, 1.3rem + 1.15vw, 2.35rem);
+  font-size: clamp(1.625rem, 1.3rem + 1.15vw, 2.375rem);
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.02em;
 }
 
 h3 {
-  font-size: clamp(1.2rem, 1.05rem + 0.45vw, 1.375rem);
+  font-size: clamp(1.25rem, 1.05rem + 0.45vw, 1.375rem);
   font-weight: 600;
   line-height: 1.28;
   letter-spacing: -0.01em;
@@ -435,7 +435,7 @@ p {
   border-radius: var(--radius-md);
   border: 1px solid transparent;
   font-family: var(--font-sans);
-  font-size: 0.9375rem;
+  font-size: 1rem;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
@@ -540,7 +540,7 @@ p {
 
 .hero-signal-lead {
   max-inline-size: 56ch;
-  font-size: 1.0625rem;
+  font-size: 1.125rem;
   line-height: 1.65;
   color: var(--ink-muted-dark);
 }
@@ -627,7 +627,7 @@ p {
 }
 
 .filter-line {
-  font-size: 0.9375rem;
+  font-size: 1rem;
   line-height: 1.55;
   margin: 0;
   transition: color 220ms var(--ease), opacity 220ms var(--ease), filter 220ms var(--ease);
@@ -758,7 +758,7 @@ p {
 }
 
 .sec-head p {
-  font-size: 1.0625rem;
+  font-size: 1.125rem;
   max-inline-size: 62ch;
 }
 
@@ -851,7 +851,7 @@ p {
 }
 
 .deliverable-main p {
-  font-size: 0.9375rem;
+  font-size: 1rem;
 }
 
 /* Clean Weights Panel (no nested mini-cards) */
@@ -892,7 +892,7 @@ p {
   justify-content: space-between;
   align-items: baseline;
   gap: 0.75rem;
-  font-size: 0.9375rem;
+  font-size: 1rem;
   font-weight: 500;
   color: var(--ink);
 }
@@ -958,7 +958,7 @@ p {
 }
 
 .schedule-desc {
-  font-size: 0.9375rem;
+  font-size: 1rem;
   color: var(--ink-secondary);
 }
 
@@ -1015,7 +1015,7 @@ p {
   display: grid;
   place-items: center;
   font-family: var(--font-heading);
-  font-size: 1.0625rem;
+  font-size: 1.125rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   flex-shrink: 0;
@@ -1050,7 +1050,7 @@ p {
 }
 
 .credit-role {
-  font-size: 0.9375rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--signal-teal);
 }
@@ -1165,9 +1165,9 @@ p {
   gap: 1.25rem;
 }
 
+.bts-stage h2,
 .bts-stage h3 {
   color: var(--ink-on-dark);
-  font-size: 1.375rem;
 }
 
 .bts-stage p {
@@ -1199,11 +1199,327 @@ p {
   max-inline-size: 42rem;
 }
 
-/* ---------- Subpage Compatibility Styles (Preserved cleanly until subpage rounds) ---------- */
+/* ---------- Subpage Layouts (Hướng A: Cool Slate & Hairline Ledgers) ---------- */
 .page-banner {
-  background: var(--paper-surface);
+  background: var(--signal-ground);
+  color: var(--ink-on-dark);
+  border-block-end: 1px solid var(--border-dark);
+  padding: clamp(2.5rem, 5vw, 3.75rem) var(--gutter);
+}
+
+.page-banner h1 {
+  color: var(--ink-on-dark);
+}
+
+.page-banner p {
+  color: var(--ink-muted-dark);
+  max-inline-size: 60ch;
+}
+
+.page-banner :focus-visible {
+  outline-color: var(--poster-amber);
+}
+
+.page-banner__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  color: var(--ink-muted-dark);
+}
+
+.page-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-block-start: 0.25rem;
+}
+
+.page-banner .btn--card {
+  background: var(--signal-surface);
+  border-color: var(--border-dark-strong);
+  color: var(--ink-on-dark);
+}
+
+.page-banner .btn--card:hover {
+  background: #1C242B;
+  border-color: var(--poster-amber);
+}
+
+/* Full Roster Ledger (/thanh-vien) */
+.roster-ledger {
+  border-block-start: 1px solid var(--border-strong);
+  display: grid;
+}
+
+.roster-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem 2rem;
+  padding-block: 1.5rem;
   border-block-end: 1px solid var(--border);
-  padding: clamp(2.25rem, 4.5vw, 3.25rem) var(--gutter);
+  text-decoration: none;
+  color: inherit;
+  align-items: start;
+}
+
+@media (min-width: 58rem) {
+  .roster-row {
+    grid-template-columns: minmax(16rem, 1.05fr) minmax(0, 1.35fr) auto;
+  }
+}
+
+.roster-row:hover .roster-name {
+  color: var(--signal-text);
+}
+
+.roster-ident {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.roster-name {
+  font-family: var(--font-heading);
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--ink);
+  transition: color 150ms var(--ease);
+}
+
+.roster-mid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.roster-action {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--signal-text);
+  white-space: nowrap;
+}
+
+/* Rules 3-Column Hairline Layout (/quy-che) */
+.rules-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  border-block-start: 1px solid var(--border-strong);
+  padding-block-start: 1.5rem;
+}
+
+@media (min-width: 56rem) {
+  .rules-columns {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+}
+
+.rules-col {
+  display: grid;
+  gap: 0.875rem;
+  align-content: start;
+}
+
+.rules-col__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+/* Generic Un-nested Ledger List */
+.ledger-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid var(--border-strong);
+}
+
+.ledger-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5rem 1.75rem;
+  padding-block: 1.125rem;
+  border-block-end: 1px solid var(--border);
+  align-items: baseline;
+}
+
+@media (min-width: 44rem) {
+  .ledger-item {
+    grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr);
+  }
+}
+
+.ledger-item__key {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--signal-teal);
+}
+
+.ledger-item__val {
+  display: grid;
+  gap: 0.375rem;
+}
+
+/* Rubric Scale Row (/quy-che 5 tiers without boxed nested cards) */
+.scale-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(11.5rem, 100%), 1fr));
+  border-block-start: 1px solid var(--border-strong);
+  border-block-end: 1px solid var(--border);
+  gap: 0;
+}
+
+.scale-tier {
+  padding: 1.125rem 1rem 1.125rem 0;
+  display: grid;
+  gap: 0.375rem;
+  align-content: start;
+}
+
+.scale-tier strong {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Grid (/quy-che) */
+.sig-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  border-block-start: 1px solid var(--border-strong);
+  column-gap: 2.5rem;
+}
+
+.sig-entry {
+  padding-block: 1.125rem;
+  border-block-end: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.sig-entry__status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--signal-teal);
+  white-space: nowrap;
+}
+
+/* Individual Member Dossier Sheet (/thanh-vien/*.html — zero nested cards) */
+.profile-container {
+  max-inline-size: 54rem;
+}
+
+.profile-sheet {
+  background: var(--paper-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  display: grid;
+  gap: 1.75rem;
+}
+
+.profile-header-block {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.profile-band {
+  padding-block-start: 1.5rem;
+  border-block-start: 1px solid var(--border);
+  display: grid;
+  gap: 1.25rem;
+}
+
+.profile-quote {
+  margin: 0;
+  padding: 1.25rem 0;
+  border-block-start: 1px solid var(--border);
+  display: grid;
+  gap: 0.375rem;
+}
+
+.profile-quote__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--signal-text);
+}
+
+.profile-quote p {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.profile-two-col {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem 2.5rem;
+}
+
+@media (min-width: 44rem) {
+  .profile-two-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.profile-note {
+  font-size: 0.875rem;
+  color: var(--ink-secondary);
+}
+
+/* Archive & Media helpers (/san-pham, /thuong-hieu) */
+.drive-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.logo-stage {
+  display: grid;
+  place-items: center;
+  padding: 2.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--signal-paper);
+}
+
+.logo-stage--dark {
+  background: var(--signal-ground);
+  border-color: var(--border-dark-strong);
+}
+
+.type-sample-display {
+  font-family: var(--font-heading);
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.type-sample-body {
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--ink);
 }
 
 .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1.25rem; }
@@ -1238,7 +1554,7 @@ p {
 }
 .callout-v2 p {
   font-family: var(--font-heading);
-  font-size: clamp(1.0625rem, 1.5vw, 1.3125rem);
+  font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
   font-weight: 600;
   line-height: 1.45;
   color: var(--ink);
@@ -1322,7 +1638,7 @@ p {
   inline-size: 2rem; block-size: 2rem; border-radius: var(--radius-sm);
   background: var(--signal-ground); color: var(--ink-on-dark);
   border: 2px solid var(--paper-surface); display: grid; place-items: center;
-  font-size: 0.6875rem; font-weight: 600; margin-inline-start: -0.375rem;
+  font-size: 0.75rem; font-weight: 600; margin-inline-start: -0.375rem;
 }
 .avatar-stack span:first-child { margin-inline-start: 0; }
 
@@ -1330,6 +1646,7 @@ p {
   overflow: auto;
   max-inline-size: 100%;
   container-type: inline-size;
+  padding: 0.75rem;
   background: var(--paper-surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -1369,7 +1686,7 @@ p {
 .video-stage-meta { padding: 1rem 1.25rem; border-block-start: 1px solid var(--border-dark); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; font-size: 0.75rem; color: var(--ink-muted-dark); }
 .deliverable-bottom { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin-block-start: 1.25rem; }
 @media (min-width: 58rem) { .deliverable-bottom { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); } }
-.hero-meta-dl { margin: 0; display: grid; gap: 0.625rem; padding: 1rem 1.25rem; border-radius: var(--radius-md); background: var(--signal-paper); border: 1px solid var(--border); }
+.hero-meta-dl { margin: 0; display: grid; gap: 0.625rem; padding-block-start: 1rem; border-block-start: 1px solid var(--border); }
 .hero-meta-row { display: grid; grid-template-columns: minmax(8rem, auto) minmax(0, 1fr); gap: 0.75rem; align-items: baseline; }
 .hero-meta-row dt { font-size: 0.75rem; font-weight: 600; color: var(--ink-secondary); }
 .hero-meta-row dd { margin: 0; font-size: 0.875rem; color: var(--ink); }
@@ -1548,4 +1865,4 @@ dialog::backdrop {
 .status-dot { display: inline-block; inline-size: 0.4375rem; block-size: 0.4375rem; border-radius: 50%; background: var(--ink); flex-shrink: 0; }
 .status-dot--teal { background: var(--signal-teal); }
 .status-dot--coral { background: var(--signal-accent); }
-.profile-h2 { font-size: clamp(1.125rem, 1rem + 0.4vw, 1.3rem); font-weight: 600; }
+.profile-h2 { font-size: clamp(1.125rem, 1rem + 0.4vw, 1.25rem); font-weight: 600; }
