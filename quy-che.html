@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="assets/logo-dark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
@@ -50,29 +50,24 @@
           <li><a href="thuong-hieu.html">Thương hiệu</a></li>
           <li><a href="san-pham.html">Sản phẩm</a></li>
         </ul>
-
-        <a class="header-cta" href="index.html#tong-quan">Khám phá dự án</a>
       </nav>
     </div>
   </header>
 
   <main id="noi-dung-chinh" tabindex="-1">
     <section class="page-banner">
-      <div class="container stack-md" style="max-inline-size: 52rem; margin-inline: auto;">
-        <span class="eyebrow">Hợp đồng &amp; quy chế</span>
+      <div class="container stack-md">
         <h1>Hợp đồng thành lập nhóm &amp; quy chế hoạt động</h1>
-        <p>Kết quả thảo luận và thống nhất 100% của cả sáu thành viên trong buổi họp đầu tiên – nền móng cho một tập thể biết lắng nghe và làm việc có trách nhiệm.</p>
+        <p>Kết quả thảo luận và thống nhất 100% của cả sáu thành viên trong buổi họp đầu tiên — nền móng cho một tập thể làm việc minh bạch và chịu trách nhiệm.</p>
 
-        <div class="row-between">
-          <div class="row-between" style="gap: 0.75rem;">
-            <div class="avatar-stack" aria-hidden="true">
-              <span>MĐ</span><span>HL</span><span>QH</span><span>GH</span><span>GD</span><span>VP</span>
-            </div>
-            <span class="text-sm text-muted">Ký ngày 17/10/2026 tại TP. Hồ Chí Minh · 6/6 thành viên đã ký</span>
+        <div class="page-banner__meta">
+          <div class="avatar-stack" aria-hidden="true">
+            <span>MĐ</span><span>HL</span><span>QH</span><span>GH</span><span>GD</span><span>VP</span>
           </div>
+          <span class="tabular">Ký ngày 17/10/2026 tại TP. Hồ Chí Minh · 6/6 thành viên đã ký</span>
         </div>
 
-        <div class="btn-row">
+        <div class="page-banner__actions">
           <a class="btn btn--card btn--sm" href="tai-lieu/bien-ban-thanh-lap-nhom.md" download>Biên bản thành lập nhóm</a>
           <a class="btn btn--card btn--sm" href="tai-lieu/quy-tac-nhom.md" download>Quy tắc nhóm</a>
           <a class="btn btn--card btn--sm" href="tai-lieu/ke-hoach-giao-tiep-va-lam-viec-nhom.md" download>Kế hoạch giao tiếp</a>
@@ -93,14 +88,13 @@
     <section id="quy-tac" class="sec">
       <div class="container">
         <div class="sec-head">
-          <span class="eyebrow">3.1 Bộ Quy Tắc Ứng Xử</span>
-          <h2>Ba nhóm quy tắc rõ ràng</h2>
-          <p>Ba nhóm quy tắc rõ ràng giúp mọi người biết điều cần làm, điều cần tránh và điều nên lan tỏa.</p>
+          <h2>3.1 Ba nhóm quy tắc ứng xử</h2>
+          <p>Ba ngưỡng quy định rõ điều bắt buộc giữ, điều tuyệt đối tránh và những hỗ trợ được khuyến khích trong 10 tuần.</p>
         </div>
 
-        <div class="grid-3">
-          <article class="card-v2">
-            <span class="eyebrow eyebrow--teal"><span class="status-dot status-dot--teal" aria-hidden="true"></span>Cam kết tối thiểu</span>
+        <div class="rules-columns">
+          <div class="rules-col">
+            <span class="rules-col__tag"><span class="status-dot status-dot--teal" aria-hidden="true"></span>Cam kết tối thiểu</span>
             <h3>Bắt buộc làm</h3>
             <ul class="rule-ul">
               <li>Tuân thủ 100% deadline (báo trước ≥ 12 giờ cho nhóm trưởng nếu có sự cố)</li>
@@ -109,10 +103,10 @@
               <li>Lưu trữ tài liệu, biên bản, minh chứng đúng thư mục Google Drive chung</li>
               <li>Lắng nghe không phán xét, tôn trọng mọi góc nhìn</li>
             </ul>
-          </article>
+          </div>
 
-          <article class="card-v2">
-            <span class="eyebrow"><span class="status-dot status-dot--coral" aria-hidden="true"></span>Giới hạn cần giữ</span>
+          <div class="rules-col">
+            <span class="rules-col__tag"><span class="status-dot status-dot--coral" aria-hidden="true"></span>Giới hạn cần giữ</span>
             <h3>Tuyệt đối không làm</h3>
             <ul class="rule-ul">
               <li>Không im lặng hoặc phớt lờ tin nhắn quá 24 giờ khi không xin phép trước</li>
@@ -121,82 +115,85 @@
               <li>Không chỉ trích cá nhân hay dùng ngôn từ thiếu văn minh</li>
               <li>Không lan tỏa thái độ tiêu cực, bàn lùi ảnh hưởng tinh thần chung</li>
             </ul>
-          </article>
+          </div>
 
-          <article class="card-v2">
-            <span class="eyebrow eyebrow--muted"><span class="status-dot" aria-hidden="true"></span>Khuyến khích</span>
+          <div class="rules-col">
+            <span class="rules-col__tag"><span class="status-dot" aria-hidden="true"></span>Khuyến khích</span>
             <h3>Khuyến khích làm</h3>
             <ul class="rule-ul">
               <li>Chủ động hỗ trợ đồng đội khi gặp khó khăn hoặc quá tải</li>
               <li>Đề xuất công cụ sáng tạo (AI, storyboard, hiệu ứng âm thanh)</li>
               <li>Ghi nhận và khen ngợi kịp thời đóng góp của thành viên khác</li>
             </ul>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- 3.2 Kế Hoạch Giao Tiếp -->
-    <section id="giao-tiep" class="sec sec--card">
+    <section id="giao-tiep" class="sec sec--surface">
       <div class="container stack-md">
-        <div class="sec-head" style="margin-block-end: 1rem;">
-          <span class="eyebrow">3.2 Kế Hoạch Giao Tiếp &amp; Họp Nhóm</span>
-          <h2>Nhịp họp &amp; Kênh làm việc thống nhất</h2>
+        <div class="sec-head">
+          <h2>3.2 Lịch họp &amp; kênh làm việc thống nhất</h2>
+          <p>Giữ nhịp trao đổi cố định và thời hạn phản hồi cụ thể để tránh tình trạng trễ việc vì hiểu nhầm.</p>
         </div>
 
-        <div class="grid-3">
-          <article class="card-v2">
-            <h3>Họp online cố định</h3>
-            <p class="text-sm">02 buổi mỗi tuần để đánh giá tiến độ và phân công công việc tuần mới.</p>
-            <div class="btn-row">
-              <span class="chip">Thứ Năm · 12:00</span>
-              <span class="chip chip--teal">Thứ Bảy · 20:00</span>
+        <ul class="ledger-rows">
+          <li class="ledger-item">
+            <span class="ledger-item__key tabular">Họp online · 2 buổi/tuần</span>
+            <div class="ledger-item__val">
+              <h3>Đánh giá tiến độ và chốt đầu việc tuần mới</h3>
+              <p>Cố định vào Thứ Năm (12:00) và Thứ Bảy (20:00), điểm danh và chốt deadline ngay cuối buổi.</p>
             </div>
-          </article>
-
-          <article class="card-v2">
-            <h3>Họp offline trực tiếp</h3>
-            <p class="text-sm">Tại thư viện trường trong giai đoạn quay phim, dựng clip và chạy thử nghiệm website.</p>
-          </article>
-
-          <article class="card-v2">
-            <h3>Quy trình báo cáo</h3>
-            <ol class="rule-ol">
-              <li>Cập nhật tiến độ cá nhân trên Google Sheets sau mỗi đầu việc.</li>
-              <li>Lưu biên bản họp và ảnh minh chứng vào Google Drive.</li>
-              <li>Nhóm trưởng tổng hợp báo cáo tiến độ và nộp hàng tuần.</li>
-            </ol>
-          </article>
-        </div>
-
-        <div class="grid-2">
-          <article class="card-v2">
-            <h3>Kênh giao tiếp</h3>
-            <ul class="rule-ul">
-              <li><strong>Zalo:</strong> Trao đổi nhanh, thông báo khẩn cấp.</li>
-              <li><strong>Google Drive:</strong> Lưu trữ tài nguyên, minh chứng, kịch bản.</li>
-              <li><strong>Google Sheets:</strong> Theo dõi tiến độ và deadline.</li>
-            </ul>
-          </article>
-
-          <article class="card-v2">
-            <h3>Quy tắc phản hồi</h3>
-            <ul class="rule-ul">
-              <li><strong>Trước ≥ 24 giờ:</strong> Nhóm trưởng gửi thông báo họp.</li>
-              <li><strong>Trong 24 giờ:</strong> Thả icon hoặc trả lời xác nhận.</li>
-              <li><strong>Sau 12 giờ:</strong> Chưa thấy phản hồi, Nhóm trưởng gọi điện trực tiếp.</li>
-            </ul>
-          </article>
-        </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-item__key">Họp offline</span>
+            <div class="ledger-item__val">
+              <h3>Làm việc trực tiếp tại thư viện trường</h3>
+              <p>Triển khai vào các giai đoạn quay phim, dựng clip và chạy kiểm thử website thực tế.</p>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-item__key">Quy trình báo cáo</span>
+            <div class="ledger-item__val">
+              <h3>Cập nhật Sheets → Lưu Drive → Nộp báo cáo tuần</h3>
+              <ol class="rule-ol">
+                <li>Cập nhật tiến độ cá nhân trên Google Sheets sau mỗi đầu việc.</li>
+                <li>Lưu biên bản họp và ảnh minh chứng vào Google Drive.</li>
+                <li>Nhóm trưởng tổng hợp báo cáo tiến độ và nộp hàng tuần.</li>
+              </ol>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-item__key">Kênh giao tiếp</span>
+            <div class="ledger-item__val">
+              <ul class="rule-ul">
+                <li><strong>Zalo:</strong> Trao đổi nhanh, thông báo khẩn cấp.</li>
+                <li><strong>Google Drive:</strong> Lưu trữ tài nguyên, minh chứng, kịch bản.</li>
+                <li><strong>Google Sheets:</strong> Theo dõi tiến độ và deadline.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-item__key">Quy tắc phản hồi</span>
+            <div class="ledger-item__val">
+              <ul class="rule-ul">
+                <li><strong>Trước ≥ 24 giờ:</strong> Nhóm trưởng gửi thông báo họp.</li>
+                <li><strong>Trong 24 giờ:</strong> Thả icon hoặc trả lời xác nhận.</li>
+                <li><strong>Sau 12 giờ:</strong> Chưa thấy phản hồi, Nhóm trưởng gọi điện trực tiếp.</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- 3.3 Thưởng - Phạt & Đánh Giá Chéo -->
     <section id="thuong-phat" class="sec">
       <div class="container stack-md">
-        <div class="sec-head" style="margin-block-end: 0.75rem;">
-          <span class="eyebrow">3.3 Cơ Chế Thưởng – Phạt &amp; Đánh Giá Chéo</span>
-          <h2>Thưởng – động lực phát triển &amp; Phạt – cơ chế kỷ luật</h2>
+        <div class="sec-head">
+          <h2>3.3 Cơ chế thưởng – phạt &amp; đánh giá chéo</h2>
+          <p>Quy đổi rõ ràng thành điểm tuần, quỹ kỷ luật và thang chấm chéo 5 bậc vào cuối kỳ.</p>
         </div>
 
         <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-thuong-phat">
@@ -229,35 +226,52 @@
           </table>
         </div>
 
-        <div class="card-v2">
+        <div class="stack-sm">
           <h3>Thang điểm đánh giá chéo cuối kỳ</h3>
           <p class="text-sm">Mỗi thành viên đánh giá 5 người còn lại, kèm minh chứng và lý do cụ thể.</p>
-          <div class="grid-5">
-            <div class="step-card"><strong>10 điểm · Xuất sắc</strong><span class="text-sm text-muted">Hoàn thành xuất sắc, hỗ trợ tích cực, thực hành lắng nghe tốt.</span></div>
-            <div class="step-card"><strong>8–9 điểm · Tốt</strong><span class="text-sm text-muted">Hoàn thành tốt, đúng hạn, hợp tác chuẩn mực.</span></div>
-            <div class="step-card"><strong>6–7 điểm · Khá / Đạt</strong><span class="text-sm text-muted">Mức chấp nhận được, có sai sót nhỏ đã khắc phục.</span></div>
-            <div class="step-card"><strong>1–5 điểm · Yếu</strong><span class="text-sm text-muted">Chưa hoàn thành, trễ hạn nhiều, thiếu hợp tác.</span></div>
-            <div class="step-card"><strong>0 điểm · Khai trừ</strong><span class="text-sm text-muted">Không đóng góp hoặc bị khai trừ khỏi nhóm.</span></div>
+          <div class="scale-strip">
+            <div class="scale-tier"><strong>10 điểm · Xuất sắc</strong><span class="text-sm text-muted">Hoàn thành xuất sắc, hỗ trợ tích cực, thực hành lắng nghe tốt.</span></div>
+            <div class="scale-tier"><strong>8–9 điểm · Tốt</strong><span class="text-sm text-muted">Hoàn thành tốt, đúng hạn, hợp tác chuẩn mực.</span></div>
+            <div class="scale-tier"><strong>6–7 điểm · Khá / Đạt</strong><span class="text-sm text-muted">Mức chấp nhận được, có sai sót nhỏ đã khắc phục.</span></div>
+            <div class="scale-tier"><strong>1–5 điểm · Yếu</strong><span class="text-sm text-muted">Chưa hoàn thành, trễ hạn nhiều, thiếu hợp tác.</span></div>
+            <div class="scale-tier"><strong>0 điểm · Khai trừ</strong><span class="text-sm text-muted">Không đóng góp hoặc bị khai trừ khỏi nhóm.</span></div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Chữ ký xác nhận -->
-    <section id="chu-ky" class="sec sec--card">
+    <section id="chu-ky" class="sec sec--surface">
       <div class="container stack-md">
-        <div class="sec-head" style="margin-block-end: 0.5rem;">
-          <span class="eyebrow">Cam kết</span>
-          <h2>Chữ ký xác nhận</h2>
+        <div class="sec-head">
+          <h2>Chữ ký xác nhận 6/6 thành viên</h2>
           <p>Hợp đồng có hiệu lực từ ngày ký (17/10/2026 tại TP. Hồ Chí Minh) đến khi môn Kỹ năng mềm kết thúc.</p>
         </div>
-        <div class="grid-3">
-          <div class="card-v2"><span class="eyebrow eyebrow--teal"><span class="status-dot status-dot--teal" aria-hidden="true"></span>Đã ký</span><h3>Trần Minh Đạt</h3><span class="text-sm text-muted">Nhóm trưởng · 26127519</span></div>
-          <div class="card-v2"><span class="eyebrow eyebrow--teal"><span class="status-dot status-dot--teal" aria-hidden="true"></span>Đã ký</span><h3>Ngô Hoàng Long</h3><span class="text-sm text-muted">Tài nguyên &amp; Báo cáo · 26127264</span></div>
-          <div class="card-v2"><span class="eyebrow eyebrow--teal"><span class="status-dot status-dot--teal" aria-hidden="true"></span>Đã ký</span><h3>Trần Quang Huy</h3><span class="text-sm text-muted">Đạo diễn &amp; Video/Audio · 26127187</span></div>
-          <div class="card-v2"><span class="eyebrow eyebrow--teal"><span class="status-dot status-dot--teal" aria-hidden="true"></span>Đã ký</span><h3>Nguyễn Gia Huy</h3><span class="text-sm text-muted">Thiết kế Web &amp; Poster · 26127175</span></div>
-          <div class="card-v2"><span class="eyebrow eyebrow--teal"><span class="status-dot status-dot--teal" aria-hidden="true"></span>Đã ký</span><h3>Huỳnh Gia Duy</h3><span class="text-sm text-muted">Biên kịch chính · 26127100</span></div>
-          <div class="card-v2"><span class="eyebrow eyebrow--teal"><span class="status-dot status-dot--teal" aria-hidden="true"></span>Đã ký</span><h3>Lê Vĩnh Phúc</h3><span class="text-sm text-muted">Hậu cần &amp; Kiểm thử · 26127367</span></div>
+        <div class="sig-grid">
+          <div class="sig-entry">
+            <div><h3>Trần Minh Đạt</h3><span class="text-sm text-muted tabular">Nhóm trưởng · 26127519</span></div>
+            <span class="sig-entry__status">Đã ký</span>
+          </div>
+          <div class="sig-entry">
+            <div><h3>Ngô Hoàng Long</h3><span class="text-sm text-muted tabular">Tài nguyên &amp; Báo cáo · 26127264</span></div>
+            <span class="sig-entry__status">Đã ký</span>
+          </div>
+          <div class="sig-entry">
+            <div><h3>Trần Quang Huy</h3><span class="text-sm text-muted tabular">Đạo diễn &amp; Video/Audio · 26127187</span></div>
+            <span class="sig-entry__status">Đã ký</span>
+          </div>
+          <div class="sig-entry">
+            <div><h3>Nguyễn Gia Huy</h3><span class="text-sm text-muted tabular">Thiết kế Web &amp; Poster · 26127175</span></div>
+            <span class="sig-entry__status">Đã ký</span>
+          </div>
+          <div class="sig-entry">
+            <div><h3>Huỳnh Gia Duy</h3><span class="text-sm text-muted tabular">Biên kịch chính · 26127100</span></div>
+            <span class="sig-entry__status">Đã ký</span>
+          </div>
+          <div class="sig-entry">
+            <div><h3>Lê Vĩnh Phúc</h3><span class="text-sm text-muted tabular">Hậu cần &amp; Kiểm thử · 26127367</span></div>
+            <span class="sig-entry__status">Đã ký</span>
+          </div>
         </div>
       </div>
     </section>
@@ -267,13 +281,27 @@
     <div class="container">
       <div class="footer-grid">
         <div class="stack-sm">
-          <strong class="text-ink" style="font-family: var(--font-heading); font-weight: 500;">Listening Lab – Nhóm 06</strong>
-          <p class="text-sm text-ink-muted">Đồ án Kỹ năng mềm 2026–2027</p>
-          <p style="color: #FDBA74; font-family: var(--font-heading); font-weight: 500; font-size: 0.875rem;"><span lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</span></p>
+          <div class="brand-link" style="min-block-size: auto;">
+            <svg class="brand-mark" viewBox="0 0 1024 1024" fill="none" aria-hidden="true">
+              <path d="M248 8H776C930 8 1016 94 1016 248V776C1016 930 930 1016 776 1016H248C94 1016 8 930 8 776V248C8 94 94 8 248 8Z" fill="#1E293B" stroke="#334155" stroke-width="16"/>
+              <path d="M746 122.5H235A112.5 112.5 0 0 0 122.5 235V645A112.5 112.5 0 0 0 235 757.5H296L256 900L428 757.5H789A112.5 112.5 0 0 0 901.5 645V338" stroke="#0D9488" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M327 514A21 21 0 0 1 306 493C307 355 415 248 560 248C660 248 728 298 738 352C740 364 734 373 722 382C692 406 655 460 618 530L574 560C582 475 628 395 688 348C676 312 618 293 560 293C438 293 350 380 348 493A21 21 0 0 1 327 514Z" fill="#F97316"/>
+              <line x1="460" y1="532" x2="460" y2="604" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+              <line x1="506" y1="491" x2="506" y2="645" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+              <line x1="552.5" y1="532" x2="552.5" y2="604" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+              <ellipse cx="327.5" cy="563" rx="71.25" ry="101.75" stroke="#FFFFFF" stroke-width="50.5"/>
+              <circle cx="680.5" cy="583" r="86.5" stroke="#FFFFFF" stroke-width="50.5"/>
+            </svg>
+            <div class="stack-xs">
+              <strong class="text-ink" style="font-family: var(--font-heading); font-weight: 700;">Listening Lab – Nhóm 06</strong>
+              <span class="text-sm text-ink-muted">Đồ án Kỹ năng mềm 2026–2027</span>
+            </div>
+          </div>
+          <p class="footer-slogan"><span lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</span></p>
           <p class="text-sm text-ink-muted">Lắng nghe bằng tâm trí rộng mở, kết nối bằng trái tim chân thành</p>
         </div>
         <div class="stack-sm">
-          <h3 class="text-ink" style="font-size: 0.875rem; font-weight: 500;">Điều hướng nhanh</h3>
+          <h3 class="footer-heading">Điều hướng nhanh</h3>
           <ul class="footer-links">
             <li><a href="index.html">Trang chủ</a></li>
             <li><a href="thanh-vien.html">Thành viên</a></li>
@@ -283,7 +311,7 @@
           </ul>
         </div>
         <div class="stack-sm">
-          <h3 class="text-ink" style="font-size: 0.875rem; font-weight: 500;">Môn học</h3>
+          <h3 class="footer-heading">Môn học</h3>
           <p class="text-sm text-ink-muted">Đồ án Kỹ năng mềm 2026–2027<br>Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM</p>
           <p class="text-sm text-ink-muted"><span class="text-ink">Đề tài:</span> <span lang="en">Already-Always-Listening</span></p>
         </div>
